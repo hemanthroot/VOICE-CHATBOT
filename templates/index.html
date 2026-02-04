@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Doubt Solver</title>
+</head>
+<body>
+    <h2>Welcome {{ name }}</h2>
+
+<form method="POST" action="/chat">
+    <textarea name="question" rows="5" cols="50" placeholder="Type your doubt here" required></textarea><br><br>
+    <button type="submit">Ask AI</button>
+</form>
+
+{% if answer %}
+<p><b>Answer:</b> {{ answer }}</p>
+{% endif %}
+
+<br>
+<a href="/logout">Logout</a>
+
+    
+</body>
+</html>

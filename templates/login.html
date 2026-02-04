@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+    <style>
+        body { background:#f0f8ff; font-family: Arial; }
+        .box {
+            width:350px; margin:100px auto;
+            background:white; padding:30px;
+            border-radius:10px; box-shadow:0 0 10px gray;
+        }
+        input { width:100%; padding:10px; margin:10px 0; }
+        button {
+            width:100%; padding:10px;
+            background:green; color:white; border:none;
+        }
+    </style>
+</head>
+<body>
+<h2>Login</h2>
+<form method="POST" action="/login">
+    <input type="email" name="email" required>
+    <input type="password" name="password" required>
+    <button type="submit">Login</button>
+</form>
+
+{% if error %}
+<p style="color:red">{{ error }}</p>
+{% endif %}
+
+</body>
+</html>
